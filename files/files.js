@@ -34,7 +34,7 @@ async function showFiles(key) {
     const item = document.createElement('li');
     const link = document.createElement('a');
     link.textContent = entry.label + ' (PDF)';
-    link.href = 'resume/#' + entry.key;
+    link.href = 'resume.pdf';
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
     const copy = document.createElement('button');
