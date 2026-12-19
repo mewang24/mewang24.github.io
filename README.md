@@ -1,6 +1,6 @@
 # Matthew E. Wang
 
-[Personal website](https://matthewwang2022-maker.github.io/) hosted on GitHub Pages.
+[Personal website](https://mewang24.github.io/) hosted on GitHub Pages.
 
 Edit the bio, contact details and links in `index.html` and the layout and colors in `style.css`. Open `index.html` in a browser to preview changes.
 
