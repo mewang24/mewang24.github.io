@@ -1,7 +1,0 @@
-{%- comment -%}
-  Formats a Reads `year`. Negative numbers are BC (-380 shows as "380 BC");
-  text such as "380 BC" or "c. 1200" is shown as written.
-{%- endcomment -%}
-{%- assign _y = include.year | append: "" -%}
-{%- assign _c = _y | slice: 0 -%}
-{%- if _c == "-" -%}{{ _y | remove_first: "-" }} BC{%- else -%}{{ _y }}{%- endif -%}

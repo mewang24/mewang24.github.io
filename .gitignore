@@ -1,46 +1,9 @@
-# Jekyll build output & cache
-_site/
-.jekyll-cache/
-.jekyll
-.jekyll-metadata
-.sass-cache/
-
-# Ruby / Bundler (deps aren't committed; GitHub Pages builds the site)
-.bundle/
-vendor/
-Gemfile
-Gemfile.lock
-
-# Node
-node_modules/
-package.json
-package-lock.json
-npm-debug.log*
-
-# Drafts / unpublished posts
-_posts/2025-08-09-wlgytanalysis.md
-_posts/2026-02-18-nostalgia.md
-_posts/2026-08-08-loneliness.md
-
-# Claude Code local config
-.claude/
-CLAUDE.md
-
-.superpowers/*
-
-# Secrets / environment
-.env
-.env.*
-
-# OS files
 .DS_Store
 Thumbs.db
-Desktop.ini
-
-# Editor scratch files
+.env
+.env.*
 *.swp
 *~
-
-_data/newreads.md
-
-GemFile
+_site/
+.jekyll-cache/
+node_modules/
