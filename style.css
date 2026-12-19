@@ -6,23 +6,46 @@ body {
   margin: 0;
   background: #fff;
   color: #091e3a;
-  font: clamp(1.125rem, 1rem + 0.35vw, 1.25rem)/1.65 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  font: 1rem/1.5 "Times New Roman", Times, serif;
 }
 
 main {
-  max-width: 40rem;
+  max-width: 40.625rem;
   margin: 0 auto;
-  padding: clamp(3rem, 14vh, 9rem) clamp(1.5rem, 5vw, 3rem);
+  padding: 2.5rem 1.25rem;
+}
+
+h1 {
+  margin: 0 0 1.25rem;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
 }
 
 p {
-  margin: 0 0 1.2em;
+  margin: 0;
   text-wrap: pretty;
+}
+
+p + p {
+  margin-top: 1rem;
+}
+
+footer {
+  margin-top: 1.5rem;
+  line-height: 1.4;
+}
+
+.social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  margin-top: 0.25rem;
 }
 
 a {
   color: inherit;
-  text-underline-offset: 0.2em;
+  text-underline-offset: 0.16em;
   text-decoration-thickness: 1px;
 }
 
@@ -32,5 +55,11 @@ a:hover {
 
 a:focus-visible {
   outline: 2px solid currentColor;
-  outline-offset: 4px;
+  outline-offset: 3px;
+}
+
+@media (max-width: 32rem) {
+  main { padding-block: 1.75rem; }
+  h1 { font-size: 1.875rem; }
+  .social { gap: 0 1.25rem; }
 }
