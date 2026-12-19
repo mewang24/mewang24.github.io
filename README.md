@@ -2,12 +2,8 @@
 
 [Personal website](https://matthewwang2022-maker.github.io/) hosted on GitHub Pages.
 
-## Editing
+Edit the introduction and LinkedIn link in `index.html` and the layout and colors in `style.css`. Open `index.html` in a browser to preview changes.
 
-Open `index.html` in a browser to preview the homepage. Update the introduction, research questions and reading links in that file. The responsive layout is in `style.css`, the light and dark mode switch is in `theme.js`, and `mark.svg` is the monogram.
+GitHub Pages publishes the root of `master`. Keep `.nojekyll` in place to serve the HTML and CSS directly.
 
-## Publishing
-
-The publishing source is the root of `master`. The site uses plain HTML, CSS and JavaScript. Keep `.nojekyll` in place to serve the files directly.
-
-The layout adapts the Jekyll Now theme in this fork. See [LICENSE](LICENSE) for the original license.
+See [LICENSE](LICENSE) for the original theme license.
