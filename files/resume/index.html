@@ -4,13 +4,31 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="refresh" content="0; url=/files/resume.pdf">
   <title>Matthew E. Wang · Résumé</title>
   <link rel="stylesheet" href="/style.css?v=90c6e054">
+  <link rel="stylesheet" href="/files/files.css">
+  <style>
+    .viewer #content { height: auto; }
+    #preview { margin: 1.25rem auto; width: 100%; max-width: 54rem; }
+    #preview img { box-shadow: 0 1px 6px #091e3a18; }
+    @media (max-width: 54rem), print { #preview { margin: 0 auto; } }
+    @media print { @page { size: letter; margin: 0; } #preview img { box-shadow: none; } }
+  </style>
 </head>
-<body>
+<body class="viewer">
   <main>
-    <p><a href="/files/resume.pdf">Open Matthew E. Wang’s résumé (PDF)</a></p>
+    <section id="content" aria-labelledby="title">
+      <header>
+        <h1 id="title">Matthew E. Wang</h1>
+        <nav aria-label="Résumé">
+          <a href="/files/resume.pdf">Open PDF</a>
+          <a href="/files/resume.pdf" download="Matthew_Wang_Resume.pdf">Download</a>
+        </nav>
+      </header>
+      <div id="preview">
+        <img src="page.webp" alt="Matthew E. Wang’s one-page résumé. Open the PDF for selectable text." width="1836" height="2376">
+      </div>
+    </section>
   </main>
 </body>
 </html>
